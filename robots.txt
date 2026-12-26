@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liuluit.com/sitemap-index.xml
